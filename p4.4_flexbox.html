@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+
+    <style>
+        .box{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+        }
+
+        /* .box3{
+            order: ;
+        } */
+
+        .container{
+            display: flex;
+            height: 600px;
+            border: 2px solid blue;
+            /* flex-direction: row; */
+            /* flex-direction: row-reverse; */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+
+            /* flex-wrap: wrap; */
+            /* flex-wrap: nowrap; */
+
+            flex-flow: row wrap;
+            gap: 2px;
+
+            justify-content: center;
+            /* justify-content: space-around; */
+            /* justify-content: space-between; */
+            /* justify-content: space-evenly; */
+
+
+            align-items: center;
+            /* align-items: flex-end; */
+            /* align-items: flex-start; */
+            /* align-items:baseline; */
+
+            /* it works when height and width are not defined */
+            /* align-items:stretch; */ 
+
+            /* align-content: flex-start; */
+            /* align-content: flex-end; */
+            /* align-content: space-between; */
+            /* align-content: space-around; */
+            /* align-content: space-evenly; */
+            
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <div class="box">0 </div>
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box box3">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box">8</div>
+        <div class="box">9</div>
+        <div class="box">10</div>
+        <div class="box">11</div>
+        <div class="box">12</div>
+        <div class="box">13</div>
+        <div class="box">14</div>
+        <div class="box">15</div>
+        <div class="box">16</div>
+    </div>
+    
+</body>
+</html>
